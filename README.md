@@ -1,6 +1,15 @@
-# Paradise Nursery - Shopping Application
+<div align="center">
 
-A React-based e-commerce shopping application for houseplants.
+# Paradise Nursery — Houseplant Shop
+
+**A React e-commerce storefront for houseplants with category browsing and a Redux-powered shopping cart.**
+
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router_7-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+</div>
 
 ## Features
 
@@ -26,7 +35,7 @@ A React-based e-commerce shopping application for houseplants.
 
 1. Clone the repository:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Hashim0011/paradise-nursery.git
 cd paradise-nursery
 ```
 
@@ -93,6 +102,10 @@ src/
 npm run build
 ```
 
+## Author
+
+**Hashim Al Masaabi** — [GitHub](https://github.com/Hashim0011) · [LinkedIn](https://www.linkedin.com/in/hashim-almasaabi-b51ba4353/)
+
 ## License
 
-This project is created for educational purposes.
+Created for educational purposes.
